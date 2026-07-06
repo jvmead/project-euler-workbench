@@ -1,0 +1,9 @@
+{
+  // Learning project: disable AI/generative completion (Copilot) so solutions
+  // are derived from scratch. LSP/IntelliSense (Pylance, Jedi) stays ON — that
+  // is API discoverability, not answer-generation. See the design spec.
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.inlineSuggest.enable": false
+}
